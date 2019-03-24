@@ -1,9 +1,9 @@
 #### ToInt
 
-    exampleDouble.ToInt(ToIntMethod.IgnoreFraction);
-    exampleDouble.ToInt(ToIntMethod.Round);
+    exampleDecimal.ToInt(ToIntMethod.IgnoreFraction);
+    exampleDecimal.ToInt(ToIntMethod.Round);
 
-Get an integer representation of the `double` value.
+Get an integer representation of the `decimal` value.
 
 The method used to calculate the correct integer is defined by the ToIntMethod value provided:
 
