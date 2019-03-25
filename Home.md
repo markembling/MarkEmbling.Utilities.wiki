@@ -6,8 +6,8 @@ This package is [available on NuGet](https://www.nuget.org/packages/MarkEmbling.
 
 #### Package Manager in Visual Studio
 
-    Install-Package MarkEmbling.Utilities -Version 1.2.0
+    Install-Package MarkEmbling.Utilities
 
 #### .NET CLI (.NET Core)
 
-    dotnet add package MarkEmbling.Utilities --version 1.2.0
+    dotnet add package MarkEmbling.Utilities
