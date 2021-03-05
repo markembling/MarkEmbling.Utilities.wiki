@@ -45,3 +45,10 @@ Get a string truncated just before the last instance of any whitespace character
     exampleString.ContainsAny("lorum", "ipsum");
 
 Returns true if the string contains any instances of any of the given strings.
+
+### Hash
+
+    exampleString.Hash(SHA256.Create());
+    exampleString.Hash(SHA512.Create(), Encoding.UTF8);
+
+Returns a hexadecimal string representation of a hashed version of the given string using the provided hashing algorithm and, optionally, character encoding. If not specified, the default encoding is UTF-8.
